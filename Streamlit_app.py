@@ -1,6 +1,12 @@
 
 import streamlit as st
 import pandas as pd
+import numpy as np
+import matplotlib as plt
+from sklearn.preprocessing import StandardScaler
+from sklearn.cluster import KMeans, AgglomerativeClustering
+from sklearn.metrics import silhouette_score
+from sklearn.decomposition import PCA
 import joblib
 from pathlib import Path
 
